@@ -1,0 +1,240 @@
+.add-client-content {
+    padding: 32px;
+    animation: fadeUp 0.4s ease both;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    max-width: 960px; /* Matched to Add Case and Edit Client width */
+    margin: 0 auto;
+    width: 100%;
+}
+
+/* ── Upgraded Back Button ── */
+.content-back-btn {
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.15); 
+    color: #ffffff;
+    cursor: pointer;
+    padding: 8px 16px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    font-size: 13px;
+    font-weight: 600;
+    transition: all 0.6s ease; 
+    align-self: flex-start;
+}
+
+.content-back-btn:hover {
+    background: #ffffff; 
+    border-color: #ffffff; 
+    color: #121212; 
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(255, 255, 255, 0.2); 
+}
+
+.content-back-btn:hover span { color: #121212; }
+.content-back-btn:hover svg,
+.content-back-btn:hover svg line,
+.content-back-btn:hover svg polyline {
+    color: #121212;
+    stroke: #121212;
+}
+
+.content-back-btn:active {
+    transform: translateY(0) scale(0.96);
+    box-shadow: none;
+}
+
+.content-back-btn svg {
+    width: 18px;
+    height: 18px;
+    transition: stroke 0.6s ease, color 0.6s ease;
+}
+
+/* ── Form Card ── */
+.addclient-form-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 40px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+    width: 100%;
+}
+
+.form-header {
+    margin-bottom: 32px;
+    padding-bottom: 24px;
+    border-bottom: 1px solid var(--border);
+}
+
+.form-header h2 {
+    margin: 0 0 8px 0;
+    font-size: 20px;
+    color: #ffffff;
+    font-weight: 600;
+}
+
+.form-header p {
+    margin: 0;
+    color: var(--text-muted);
+    font-size: 14px;
+}
+
+/* ── Form Layout & Inputs ── */
+.client-form {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+}
+
+.full-width {
+    grid-column: 1 / -1;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form-group label {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--text-muted);
+    letter-spacing: 0.03em;
+}
+
+.required-asterisk {
+    color: #ff6b6b;
+    margin-left: 2px;
+}
+
+.optional-tag {
+    color: var(--text-muted);
+    font-weight: 400;
+    font-size: 12px;
+    margin-left: 4px;
+}
+
+.form-group input,
+.form-group textarea {
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    color: #ffffff;
+    padding: 14px 16px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-family: inherit;
+    transition: all 0.2s ease;
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+/* The Gold Focus Effect */
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: none;
+    background: rgba(255, 255, 255, 0.05);
+    border-color: #D4AF37;
+    box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.15);
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+    color: rgba(255, 255, 255, 0.2);
+}
+
+/* ── Actions / Buttons ── */
+.form-actions {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 12px;
+    padding-top: 24px;
+    border-top: 1px solid var(--border);
+}
+
+.addclient-cancel-btn {
+    background: transparent;
+    border: 1px solid #333333;
+    color: #888888;
+    padding: 11px 24px;
+    border-radius: 8px;
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.addclient-cancel-btn:hover {
+    border-color: #666666;
+    color: #ffffff;
+}
+
+.addclient-submit-btn {
+    background: #ffffff;
+    color: #000000;
+    border: none;
+    padding: 11px 28px;
+    border-radius: 8px;
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: all 0.2s;
+}
+
+.addclient-submit-btn:hover:not(:disabled) {
+    background: #f0f0f0;
+}
+
+.addclient-submit-btn:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+}
+
+.addclient-submit-btn svg {
+    width: 16px;
+    height: 16px;
+    stroke-width: 2.2;
+}
+
+/* ── States ── */
+.error-banner {
+    background: rgba(255, 107, 107, 0.1);
+    border: 1px solid rgba(255, 107, 107, 0.3);
+    color: #ff6b6b;
+    padding: 16px;
+    border-radius: 8px;
+    margin-bottom: 24px;
+    font-size: 14px;
+}
+
+@media (max-width: 768px) {
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+    .form-actions {
+        flex-direction: column-reverse;
+    }
+    .form-actions button {
+        width: 100%;
+        justify-content: center;
+    }
+}

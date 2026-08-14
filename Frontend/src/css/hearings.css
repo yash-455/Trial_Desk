@@ -1,0 +1,344 @@
+.hearings-content {
+    padding: 24px 32px;
+    animation: fadeIn 0.4s ease-out;
+}
+
+/* ── Tabs ── */
+.hearings-tabs {
+    display: flex;
+    gap: 4px;
+    margin-bottom: 20px;
+    border-bottom: 1px solid #222222;
+    padding-bottom: 0;
+}
+
+.hearings-tab {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 20px;
+    background: none;
+    border: none;
+    border-bottom: 2px solid transparent;
+    color: #888888;
+    font-size: 14px;
+    font-weight: 500;
+    font-family: 'Inter', sans-serif;
+    cursor: pointer;
+    transition: color 0.15s, border-color 0.15s;
+    margin-bottom: -1px;
+}
+
+.hearings-tab:hover { color: #cccccc; }
+
+.hearings-tab.active {
+    color: #ffffff;
+    border-bottom-color: #ffffff;
+    font-weight: 700;
+}
+
+.tab-count {
+    background: #222222;
+    color: #888888;
+    font-size: 11px;
+    font-weight: 600;
+    padding: 2px 7px;
+    border-radius: 20px;
+    font-family: 'JetBrains Mono', monospace;
+}
+
+.hearings-tab.active .tab-count {
+    background: #ffffff;
+    color: #000000;
+}
+
+/* ── Toolbar ── */
+.hearings-toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 24px;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+.toolbar-left {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex: 1;
+}
+
+.new-hearing-btn {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: #ffffff;
+    color: #000000;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 14px;
+    cursor: pointer;
+    transition: all 0.2s;
+    white-space: nowrap;
+}
+
+.new-hearing-btn svg { width: 16px; height: 16px; }
+.new-hearing-btn:hover { background: #f0f0f0; }
+
+/* ── Table ── */
+.hearings-table-card {
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 16px;
+    overflow: hidden;
+}
+
+.hearings-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.hearings-table th {
+    padding: 16px 20px;
+    font-size: 0.82rem;
+    font-weight: 600;
+    color: rgba(255, 255, 255, 0.5);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    background: rgba(255, 255, 255, 0.02);
+}
+
+.hearings-table td {
+    padding: 16px 20px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 0.9rem;
+    vertical-align: middle;
+}
+
+.hearings-table tr:last-child td { border-bottom: none; }
+.hearings-table tr:hover td { background: rgba(255, 255, 255, 0.02); }
+
+/* ── Case cell ── */
+.hearing-case-number {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 13px;
+    color: #D4AF37;
+    font-weight: 600;
+}
+
+.hearing-case-name {
+    font-size: 12px;
+    color: rgba(255, 255, 255, 0.5);
+    margin-top: 3px;
+}
+
+.hearing-case-status {
+    font-size: 11px;
+    margin-top: 4px;
+    display: block;
+    text-transform: capitalize;
+}
+
+/* ── Date & time cells ── */
+.hearing-date { font-weight: 500; color: #fff; font-size: 13px; }
+.hearing-time { font-size: 12px; color: rgba(255, 255, 255, 0.5); margin-top: 2px; }
+
+/* ── Days label ── */
+.days-label {
+    display: inline-block;
+    margin-top: 4px;
+    font-size: 11px;
+    font-weight: 600;
+    padding: 2px 8px;
+    border-radius: 20px;
+    font-family: 'JetBrains Mono', monospace;
+}
+
+.days-today {
+    background: rgba(212, 175, 55, 0.15);
+    color: #D4AF37;
+    border: 1px solid rgba(212, 175, 55, 0.3);
+}
+
+.days-soon {
+    background: rgba(74, 222, 128, 0.1);
+    color: #4ade80;
+    border: 1px solid rgba(74, 222, 128, 0.25);
+}
+
+.days-normal {
+    background: rgba(255, 255, 255, 0.06);
+    color: #888888;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.days-past {
+    background: rgba(255, 107, 107, 0.08);
+    color: #ff6b6b;
+    border: 1px solid rgba(255, 107, 107, 0.2);
+}
+
+/* ── Outcome pill ── */
+.status-pill {
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 600;
+    background: rgba(255,255,255,0.07);
+    color: #ffffff;
+    border: 1px solid rgba(255,255,255,0.15);
+    white-space: nowrap;
+}
+
+/* ── Filter ── */
+.filter-group {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: #0a0a0a;
+    border: 1px solid #222222;
+    border-radius: 8px;
+    padding: 0 12px;
+    height: 38px;
+}
+
+.filter-icon { width: 16px; height: 16px; color: #888888; }
+
+.status-select {
+    background: transparent;
+    border: none;
+    color: #ffffff;
+    font-size: 13px;
+    padding: 2px 0;
+    outline: none;
+    cursor: pointer;
+}
+
+.status-select option { background: #0a0a0a; color: #ffffff; }
+
+.notes-cell { font-size: 12px; color: rgba(255,255,255,0.4); max-width: 180px; }
+
+.action-dots {
+    background: none;
+    border: none;
+    color: rgba(255, 255, 255, 0.6);
+    cursor: pointer;
+    padding: 4px;
+    border-radius: 4px;
+}
+
+.action-dots:hover {
+    color: #ffffff;
+    background: rgba(255, 255, 255, 0.05);
+}
+
+.action-menu {
+    background: #0f0f0f;
+    border: 1px solid #2a2a2a;
+    border-radius: 10px;
+    min-width: 140px;
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.45);
+    overflow: hidden;
+}
+
+.action-menu-item {
+    width: 100%;
+    text-align: left;
+    background: transparent;
+    border: none;
+    color: #f5f5f5;
+    padding: 10px 12px;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.action-menu-item:hover {
+    background: rgba(255, 255, 255, 0.06);
+}
+
+.action-menu-delete {
+    color: #ff9d9d;
+}
+
+.action-menu-delete:hover {
+    background: rgba(255, 107, 107, 0.14);
+}
+
+.modal-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.65);
+    display: grid;
+    place-items: center;
+    z-index: 10000;
+}
+
+.modal-card {
+    width: min(92vw, 420px);
+    background: #0f0f0f;
+    border: 1px solid #2a2a2a;
+    border-radius: 14px;
+    padding: 20px;
+}
+
+.modal-title {
+    font-size: 18px;
+    font-weight: 700;
+    color: #ffffff;
+    margin-bottom: 8px;
+}
+
+.modal-desc {
+    color: rgba(255, 255, 255, 0.65);
+    font-size: 14px;
+    line-height: 1.45;
+}
+
+.modal-actions {
+    margin-top: 18px;
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+}
+
+.btn-cancel {
+    border: 1px solid #2a2a2a;
+    background: #181818;
+    color: #d6d6d6;
+    padding: 8px 14px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.btn-cancel:hover {
+    background: #1f1f1f;
+}
+
+.btn-delete {
+    border: none;
+    background: #ffffff;
+    color: #000000;
+    padding: 8px 14px;
+    border-radius: 8px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.btn-delete:hover {
+    background: #f0f0f0;
+}
+
+.no-results {
+    text-align: center;
+    padding: 40px !important;
+    color: rgba(255,255,255,0.3);
+    font-style: italic;
+}
+
+@keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }

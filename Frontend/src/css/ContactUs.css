@@ -1,0 +1,251 @@
+/* ── Contact Us — additional styles ─────────────────────────
+   Shared container/header/hero/footer come from PrivacyPolicy.css
+   This file only covers the contact-specific components.
+──────────────────────────────────────────────────────────── */
+
+/* ── Contact Cards ── */
+.cu-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.5rem;
+  width: 100%;
+}
+
+.cu-card {
+  padding: 2.2rem 2rem;
+  border-radius: 18px;
+  background: rgba(18, 18, 30, 0.55);
+  border: 1px solid rgba(100, 108, 255, 0.15);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  text-align: center;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+.cu-card:hover {
+  border-color: rgba(100, 108, 255, 0.4);
+  box-shadow: 0 12px 40px rgba(100, 108, 255, 0.12);
+  transform: translateY(-5px);
+}
+
+.cu-card-icon {
+  font-size: 2.2rem;
+  margin-bottom: 1rem;
+  line-height: 1;
+}
+
+.cu-card h3 {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin: 0 0 1rem;
+}
+
+.cu-card p {
+  font-size: 0.88rem;
+  color: rgba(255, 255, 255, 0.60);
+  margin: 0.15rem 0;
+  line-height: 1.5;
+}
+
+.cu-link {
+  display: block;
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: #818cf8;
+  text-decoration: none;
+  margin: 0.3rem 0 0.1rem;
+  transition: color 0.2s ease;
+}
+
+.cu-link:hover {
+  color: #c084fc;
+}
+
+.cu-sub {
+  font-size: 0.78rem !important;
+  color: rgba(255, 255, 255, 0.38) !important;
+  margin-bottom: 0.8rem !important;
+}
+
+/* ── Office Hours Banner ── */
+.cu-hours {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0;
+  padding: 1.8rem 2.5rem;
+  border-radius: 16px;
+  background: rgba(18, 18, 30, 0.50);
+  border: 1px solid rgba(100, 108, 255, 0.12);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
+.cu-hours-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.3rem;
+  padding: 0 2.5rem;
+}
+
+.cu-hours-label {
+  font-size: 0.78rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: rgba(255, 255, 255, 0.42);
+}
+
+.cu-hours-value {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.cu-hours-divider {
+  width: 1px;
+  height: 40px;
+  background: rgba(100, 108, 255, 0.2);
+  flex-shrink: 0;
+}
+
+/* ── Contact Form ── */
+.cu-form-section {
+  width: 100%;
+  background: rgba(18, 18, 30, 0.55);
+  border: 1px solid rgba(100, 108, 255, 0.15);
+  border-radius: 20px;
+  padding: 2.8rem;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.cu-form-header {
+  margin-bottom: 2rem;
+}
+
+.cu-form-header h2 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin: 0 0 0.5rem;
+  background: linear-gradient(to right, #ffffff, #c084fc);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+}
+
+.cu-form-header p {
+  font-size: 0.95rem;
+  color: rgba(255, 255, 255, 0.55);
+  margin: 0;
+}
+
+.cu-form-header p strong {
+  color: rgba(255, 255, 255, 0.80);
+}
+
+/* Success message */
+.cu-success {
+  margin-bottom: 1.5rem;
+  padding: 1rem 1.4rem;
+  border-radius: 12px;
+  background: rgba(16, 185, 129, 0.12);
+  border: 1px solid rgba(16, 185, 129, 0.35);
+  color: #6ee7b7;
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+.cu-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.3rem;
+}
+
+.cu-form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.3rem;
+}
+
+.cu-form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.cu-form-group label {
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.65);
+  letter-spacing: 0.03em;
+}
+
+.cu-form-group input,
+.cu-form-group textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 0.85rem 1.1rem;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(100, 108, 255, 0.2);
+  color: rgba(255, 255, 255, 0.88);
+  font-size: 0.95rem;
+  font-family: inherit;
+  outline: none;
+  transition: border-color 0.25s ease, box-shadow 0.25s ease, background 0.25s ease;
+  resize: vertical;
+}
+
+.cu-form-group input::placeholder,
+.cu-form-group textarea::placeholder {
+  color: rgba(255, 255, 255, 0.25);
+}
+
+.cu-form-group input:focus,
+.cu-form-group textarea:focus {
+  border-color: rgba(100, 108, 255, 0.55);
+  background: rgba(100, 108, 255, 0.06);
+  box-shadow: 0 0 0 3px rgba(100, 108, 255, 0.12);
+}
+
+.cu-submit {
+  align-self: flex-start;
+  padding: 0.85em 2.4em;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #6366f1, #7c3aed);
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 700;
+  font-family: inherit;
+  border: none;
+  cursor: pointer;
+  transition: background 0.25s ease, transform 0.2s ease, box-shadow 0.25s ease;
+  box-shadow: 0 4px 16px rgba(99, 102, 241, 0.35);
+  letter-spacing: 0.02em;
+}
+
+.cu-submit:hover {
+  background: linear-gradient(135deg, #818cf8, #6366f1);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(99, 102, 241, 0.45);
+}
+
+.cu-submit:active {
+  transform: translateY(0);
+}
+
+/* ── Responsive ── */
+@media (max-width: 640px) {
+  .cu-form-row { grid-template-columns: 1fr; }
+  .cu-form-section { padding: 1.8rem 1.4rem; }
+  .cu-hours { flex-direction: column; gap: 1rem; }
+  .cu-hours-divider { width: 60px; height: 1px; }
+  .cu-hours-item { padding: 0; }
+}

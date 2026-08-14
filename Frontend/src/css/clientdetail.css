@@ -1,0 +1,282 @@
+.client-detail-content {
+    padding: 32px;
+    animation: fadeUp 0.4s ease both;
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* ── Upgraded Back Button (Content Area) ── */
+.content-back-btn {
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.15); 
+    color: #ffffff;
+    cursor: pointer;
+    padding: 8px 16px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    font-size: 13px;
+    font-weight: 600;
+    transition: all 0.6s ease; 
+    align-self: flex-start; /* Keeps it strictly on the left */
+    margin-bottom: -10px; /* Pulls the profile card a bit closer to it */
+}
+
+.content-back-btn:hover {
+    background: #ffffff; 
+    border-color: #ffffff; 
+    color: #121212; 
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(255, 255, 255, 0.2); 
+}
+
+.content-back-btn:hover span {
+    color: #121212;
+}
+
+.content-back-btn:hover svg,
+.content-back-btn:hover svg line,
+.content-back-btn:hover svg polyline {
+    color: #121212;
+    stroke: #121212;
+}
+
+.content-back-btn:active {
+    transform: translateY(0) scale(0.96);
+    box-shadow: none;
+}
+
+.content-back-btn svg {
+    width: 18px;
+    height: 18px;
+    transition: stroke 0.6s ease, color 0.6s ease;
+}
+
+/* ── Profile Card ── */
+.profile-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 32px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+}
+
+.profile-header {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    margin-bottom: 32px;
+    padding-bottom: 32px;
+    border-bottom: 1px solid var(--border);
+}
+
+.profile-avatar-large {
+    width: 80px;
+    height: 80px;
+    border-radius: 16px;
+    background: rgba(212, 175, 55, 0.15);
+    color: #D4AF37;
+    font-size: 28px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid rgba(212, 175, 55, 0.3);
+}
+
+.profile-title-area {
+    flex: 1;
+}
+
+.profile-name {
+    font-size: 24px;
+    font-weight: 700;
+    color: #ffffff;
+    margin: 0 0 6px 0;
+}
+
+.profile-id {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 13px;
+    color: var(--text-muted);
+    margin: 0;
+}
+
+.edit-profile-btn {
+    background: transparent;
+    color: #ffffff;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 10px 16px;
+    font-size: 13px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.edit-profile-btn:hover {
+    background: rgba(255, 255, 255, 0.05);
+    border-color: #555555;
+}
+
+.edit-profile-btn svg {
+    width: 16px;
+    height: 16px;
+}
+
+/* ── Profile Details Grid ── */
+.profile-details-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 24px;
+}
+
+.detail-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+}
+
+.detail-icon {
+    color: #D4AF37;
+    background: rgba(212, 175, 55, 0.1);
+    padding: 10px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.detail-icon svg {
+    width: 20px;
+    height: 20px;
+}
+
+.detail-label {
+    font-size: 12px;
+    color: var(--text-muted);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-bottom: 4px;
+    font-weight: 600;
+}
+
+.detail-value {
+    font-size: 15px;
+    color: #ffffff;
+    font-weight: 500;
+}
+
+/* ── Associated Cases ── */
+.client-cases-section {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.section-title {
+    font-size: 18px;
+    font-weight: 600;
+    color: #ffffff;
+    margin: 0;
+}
+
+.cases-table-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.cases-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.cases-table th {
+    background: rgba(255, 255, 255, 0.02);
+    text-align: left;
+    padding: 16px 20px;
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--text-muted);
+    border-bottom: 2px solid var(--border);
+}
+
+.cases-table td {
+    padding: 16px 20px;
+    border-bottom: 1px solid var(--border);
+    vertical-align: middle;
+}
+
+.cases-table tr:last-child td {
+    border-bottom: none;
+}
+
+.cases-table tr:hover td {
+    background: rgba(212, 175, 55, 0.02);
+}
+
+.case-id {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 13px;
+    color: #ffffff;
+    font-weight: 500;
+}
+
+.matter-name {
+    font-weight: 600;
+    color: var(--text);
+    font-size: 14px;
+}
+
+.type-cell, .date-cell {
+    color: #a0aec0;
+    font-size: 13px;
+}
+
+.status-pill {
+    display: inline-block;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.status-pill.open { background: rgba(34, 197, 94, 0.1); color: var(--success); border: 1px solid rgba(34, 197, 94, 0.2); }
+.status-pill.pending { background: #1a1a1a; color: #ffffff; border: 1px solid #333333; }
+.status-pill.closed { background: rgba(255, 255, 255, 0.05); color: var(--text-muted); border: 1px solid var(--border); }
+
+.loading-state, .error-state, .no-results {
+    text-align: center;
+    padding: 40px !important;
+    color: var(--text-muted);
+    font-style: italic;
+}
+
+.error-state {
+    color: #ff6b6b;
+}
+
+@media (max-width: 768px) {
+    .profile-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 16px;
+    }
+    .edit-profile-btn {
+        width: 100%;
+        justify-content: center;
+    }
+}

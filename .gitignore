@@ -1,0 +1,42 @@
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# Node / frontend
+node_modules/
+Frontend/node_modules/
+dist/
+Frontend/dist/
+coverage/
+*.log
+npm-debug.log*
+
+# Build / cache
+*.sqlite3
+*.db
+
+# Secrets
+backend/.env
+backend/.env.*
+!backend/.env.example
+Frontend/.env
+Frontend/.env.*
+!Frontend/.env.example
+
+# Temporary files
+*.tmp
+*.swp
